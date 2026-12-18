@@ -1,0 +1,23 @@
+{
+  "units": "m",
+  "segments_including_openings": [
+    35
+  ],
+  "included_driveways": [
+    4
+  ],
+  "included_separate_wickets": [
+    1
+  ],
+  "expected_fence_length": 30,
+  "built_in_wicket_case": {
+    "segments_including_openings": [
+      35
+    ],
+    "included_driveways": [
+      4
+    ],
+    "included_separate_wickets": [],
+    "expected_fence_length": 31
+  }
+}
